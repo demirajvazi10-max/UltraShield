@@ -9,6 +9,9 @@ It isn't about one specific actor (e.g. the Lazarus group) but the general
 threats every developer/user faces today: trojanized open-source packages,
 fake job/recruiter scams, phishing, malicious files. The goal is for it to be
 equally useful and accessible to blind and sighted users.
+## Screenshots
+
+![UltraShield Education module: list of security topics on the left, the selected lesson on the right](screenshots/ultra-shield-1-education.png)
 
 ## What the app does
 
@@ -147,7 +150,7 @@ VirusTotal is enabled — that's expected, not a bug).
 
 ## Language
 
-The app is available in **English** and **Serbian** (Latin script). The **Srpski / English** button in the header, next to About, switches the whole interface instantly, no restart needed, and the choice is remembered (`%LOCALAPPDATA%\UltraShield\language.txt`). Until you choose, the app follows the Windows display language: Serbian on a Serbian Windows, English otherwise. The "How to support" guide follows the same choice. Your checklist progress is kept when you switch.
+The app is available in **English** and **Serbian** (Latin script). The **Srpski / English** button in the header, next to About, switches the whole interface instantly, no restart needed, and the choice is remembered (`%LOCALAPPDATA%\UltraShield\language.txt`). Until you choose, the app starts in English, like the other Ultra apps. The "How to support" guide follows the same choice. Your checklist progress is kept when you switch.
 
 ## Supporting the project
 

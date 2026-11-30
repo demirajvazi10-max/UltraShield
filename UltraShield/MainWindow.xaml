@@ -41,7 +41,7 @@
                     </StackPanel>
                 </StackPanel>
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
-                    <Button x:Name="LanguageButton" Click="LanguageButton_Click" Margin="0,0,8,0"/>
+                    <Button x:Name="LanguageButton" Tag="no-translate" Click="LanguageButton_Click" Margin="0,0,8,0"/>
                     <Button Content="About" Click="AboutButton_Click"
                             AutomationProperties.Name="About UltraShield"/>
                 </StackPanel>

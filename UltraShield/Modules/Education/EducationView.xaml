@@ -4,18 +4,32 @@
 
     <Grid Margin="14">
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="280"/>
+            <ColumnDefinition Width="320"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
 
         <StackPanel Grid.Column="0" Margin="0,0,14,0">
             <TextBlock Text="Threat topics" Style="{StaticResource SectionHeaderTextStyle}"/>
+            <!-- Long topic titles wrap onto a second line instead of being cut off behind a
+                 sideways scroll bar. -->
             <ListBox AutomationProperties.Name="Threat topics"
                      ItemsSource="{Binding Topics}"
                      SelectedItem="{Binding SelectedTopic}"
-                     DisplayMemberPath="Title"
+                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
                      Background="{StaticResource BrushSurface}"
-                     BorderBrush="{StaticResource BrushBorder}"/>
+                     BorderBrush="{StaticResource BrushBorder}">
+                <!-- The screen reader reads the title, exactly as before with DisplayMemberPath -->
+                <ListBox.ItemContainerStyle>
+                    <Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                        <Setter Property="AutomationProperties.Name" Value="{Binding Title}"/>
+                    </Style>
+                </ListBox.ItemContainerStyle>
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding Title}" TextWrapping="Wrap" Margin="0,2"/>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
         </StackPanel>
 
         <Border Grid.Column="1" Background="{StaticResource BrushSurface}"
